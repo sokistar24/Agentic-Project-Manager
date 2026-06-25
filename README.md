@@ -93,7 +93,7 @@ engineering tasks tied to the Email Router specification.
 
 1. Clone the repo and enter it:
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/sokistar24/Agentic-Project-Manager
    cd agent_project
    ```
 
